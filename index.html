@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Mehrbod Javadi - Web Designer & Front-End Developer | Ancient Persian aesthetics, modern web" />
+    <title>Mehrbodjavadi | طراح سایت مهربد جوادی</title>
+
+    <!-- Favicon (SVG based on Persian inspired logo) -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0f1e'/%3E%3Cpath d='M20 44 L32 16 L44 44' stroke='%23d4af37' stroke-width='4' fill='none' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='46' r='4' fill='%23d4af37'/%3E%3C/svg%3E" />
+
+    <!-- Fonts: Vazirmatn (Persian) + Modern English fallback (Outfit) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Font Awesome for tech & social icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <!-- ==================== LOADING SCREEN ==================== -->
+    <div id="loader" class="loader">
+        <div class="loader-persian">
+            <div class="loader-col"></div>
+            <div class="loader-emblem"><i class="fas fa-crown"></i></div>
+            <div class="loader-col"></div>
+        </div>
+        <div class="loader-text">Mehrbodjavadi</div>
+        <div class="loader-bar"><span></span></div>
+    </div>
+
+    <!-- ==================== PARTICLE CANVAS (Persian atmosphere) ==================== -->
+    <canvas id="particles-canvas" class="particles-canvas" aria-hidden="true"></canvas>
+
+    <!-- ==================== HEADER / NAV ==================== -->
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a href="#home" class="logo" aria-label="Mehrbodjavadi">
+                <span class="logo-mark">
+                    <svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true">
+                        <path d="M10 38 L24 8 L38 38" fill="none" stroke="currentColor" stroke-width="3"
+                            stroke-linejoin="round" />
+                        <circle cx="24" cy="40" r="3" fill="currentColor" />
+                        <path d="M16 30 H32" stroke="currentColor" stroke-width="2.2" />
+                    </svg>
+                </span>
+                <span class="logo-text">
+                    <span class="logo-name" data-i18n="brand">Mehrbodjavadi</span>
+                    <span class="logo-sub" data-i18n="brandSub">طراح سایت مهربد جوادی</span>
+                </span>
+            </a>
+
+            <nav class="main-nav" id="main-nav" aria-label="Primary">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link" data-i18n="navHome">خانه</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="navAbout">درباره من</a></li>
+                    <li><a href="#skills" class="nav-link" data-i18n="navSkills">مهارت‌ها</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="navContact">ارتباط با من</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark/light mode" title="تغییر تم">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+                <button class="lang-btn" id="lang-toggle" aria-label="Switch language" title="تغییر زبان">
+                    <span id="lang-label">EN</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero section" id="home">
+        <div class="hero-bg-ornaments" aria-hidden="true">
+            <span class="ornament orn-1"></span>
+            <span class="ornament orn-2"></span>
+            <span class="ornament orn-3"></span>
+            <div class="achaemenid-arch"></div>
+        </div>
+
+        <div class="container hero-inner">
+            <p class="hero-kicker reveal" data-i18n="heroKicker">✦ میراث پارسی • توسعه مدرن ✦</p>
+            <h1 class="hero-title reveal">
+                <span class="hero-glow" data-i18n="heroName">Mehrbod Javadi</span>
+            </h1>
+            <p class="hero-subtitle reveal" data-i18n="heroTitle">طراح سایت و توسعه‌دهنده فرانت‌اند</p>
+            <p class="hero-desc reveal" data-i18n="heroDesc">ایده‌ها را به تجربه‌های دیجیتال زیبا، مدرن و کاربردی تبدیل
+                می‌کنم.</p>
+
+            <div class="hero-cta reveal">
+                <a href="#about" class="btn btn-gold" data-i18n="ctaAbout">آشنایی با من</a>
+                <a href="#contact" class="btn btn-outline" data-i18n="ctaContact">ارتباط با من</a>
+            </div>
+
+            <div class="hero-scroll" aria-hidden="true">
+                <span class="mouse"><span class="wheel"></span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section class="section about" id="about">
+        <div class="container about-inner">
+            <div class="section-head reveal">
+                <span class="section-kicker" data-i18n="aboutKicker">داستان من</span>
+                <h2 class="section-title" data-i18n="aboutTitle">درباره من</h2>
+                <span class="section-line" aria-hidden="true"></span>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p class="typewriter" id="typewriter"
+                        data-typewriter-fa="من مهربد جوادی هستم؛ علاقه‌مند به طراحی و توسعه وب‌سایت‌های مدرن، زیبا و کاربرپسند. به دنیای طراحی رابط کاربری و برنامه‌نویسی وب علاقه دارم و تلاش می‌کنم با ترکیب خلاقیت، تکنولوژی و طراحی اصولی، ایده‌ها را به تجربه‌های دیجیتال جذاب تبدیل کنم."
+                        data-typewriter-en="I am Mehrbod Javadi, passionate about designing and developing modern, beautiful, and user-friendly websites. I love UI design and web programming, and I strive to turn ideas into engaging digital experiences by combining creativity, technology, and principled design.">
+                    </p>
+                    <p class="about-para reveal" data-i18n="aboutP2">هدف من ساخت وب‌سایت‌هایی است که علاوه بر ظاهر
+                        حرفه‌ای، عملکرد مناسبی داشته باشند و تجربه کاربری لذت‌بخشی ایجاد کنند. همیشه در حال یادگیری
+                        تکنولوژی‌های جدید و ارتقای مهارت‌های خودم هستم.</p>
+                    <ul class="about-points reveal">
+                        <li><i class="fas fa-gem"></i> <span data-i18n="aboutPoint1">طراحی رابط کاربری مدرن و
+                                مینیمال</span></li>
+                        <li><i class="fas fa-code"></i> <span data-i18n="aboutPoint2">توسعه فرانت‌اند با استانداردهای
+                                روز</span></li>
+                        <li><i class="fas fa-feather-alt"></i> <span data-i18n="aboutPoint3">ترکیب هنر پارسی با
+                                تکنولوژی</span></li>
+                    </ul>
+                </div>
+
+                <div class="about-visual reveal" aria-hidden="true">
+                    <div class="persian-ornament-card">
+                        <div class="ornament-svg-wrap">
+                            <svg viewBox="0 0 200 200" class="persian-star">
+                                <defs>
+                                    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#f5d97a" />
+                                        <stop offset="100%" stop-color="#b8860b" />
+                                    </linearGradient>
+                                </defs>
+                                <g fill="none" stroke="url(#goldGrad)" stroke-width="1.6">
+                                    <polygon
+                                        points="100,12 112,60 160,40 140,88 188,100 140,112 160,160 112,140 100,188 88,140 40,160 60,112 12,100 60,88 40,40 88,60" />
+                                    <circle cx="100" cy="100" r="52" />
+                                    <circle cx="100" cy="100" r="30" />
+                                    <path d="M100 20 V180 M20 100 H180" opacity=".4" />
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="card-caption" data-i18n="aboutCardCaption">هنر پارسی • کد مدرن</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-kicker" data-i18n="skillsKicker">ابزارهای من</span>
+                <h2 class="section-title" data-i18n="skillsTitle">مهارت‌های من</h2>
+                <span class="section-line" aria-hidden="true"></span>
+            </div>
+
+            <div class="skills-grid">
+                <!-- HTML -->
+                <article class="skill-card reveal" style="--accent:#e44d26;">
+                    <div class="skill-glow"></div>
+                    <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                    <h3 class="skill-name">HTML</h3>
+                    <p class="skill-desc" data-i18n="skillHtml">ساختاردهی معنایی و استاندارد وب</p>
+                </article>
+
+                <!-- CSS -->
+                <article class="skill-card reveal" style="--accent:#264de4;">
+                    <div class="skill-glow"></div>
+                    <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                    <h3 class="skill-name">CSS</h3>
+                    <p class="skill-desc" data-i18n="skillCss">طراحی واکنش‌گرا و انیمیشن‌های مدرن</p>
+                </article>
+
+                <!-- JavaScript -->
+                <article class="skill-card reveal" style="--accent:#f7df1e;">
+                    <div class="skill-glow"></div>
+                    <div class="skill-icon"><i class="fab fa-js"></i></div>
+                    <h3 class="skill-name">JavaScript</h3>
+                    <p class="skill-desc" data-i18n="skillJs">تعامل پویا و منطق سمت کلاینت</p>
+                </article>
+
+                <!-- Python -->
+                <article class="skill-card reveal" style="--accent:#3776ab;">
+                    <div class="skill-glow"></div>
+                    <div class="skill-icon"><i class="fab fa-python"></i></div>
+                    <h3 class="skill-name">Python</h3>
+                    <p class="skill-desc" data-i18n="skillPython">برنامه‌نویسی، خودکارسازی و منطق</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT / SOCIAL ==================== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-kicker" data-i18n="contactKicker">در ارتباط باشیم</span>
+                <h2 class="section-title" data-i18n="contactTitle">ارتباط با من</h2>
+                <span class="section-line" aria-hidden="true"></span>
+            </div>
+
+            <div class="social-grid">
+                <!-- Telegram -->
+                <a class="social-card reveal" href="https://t.me/mehrbodir" target="_blank" rel="noopener noreferrer"
+                    style="--social:#229ED9;">
+                    <span class="social-glow"></span>
+                    <div class="social-icon"><i class="fab fa-telegram-plane"></i></div>
+                    <div class="social-info">
+                        <h3>Telegram</h3>
+                        <p class="social-user">@mehrbodir</p>
+                    </div>
+                    <span class="social-arrow"><i class="fas fa-arrow-up-left"></i></span>
+                </a>
+
+                <!-- Instagram -->
+                <a class="social-card reveal" href="https://instagram.com/mehrbodjavadi" target="_blank"
+                    rel="noopener noreferrer" style="--social:#e1306c;">
+                    <span class="social-glow"></span>
+                    <div class="social-icon"><i class="fab fa-instagram"></i></div>
+                    <div class="social-info">
+                        <h3>Instagram</h3>
+                        <p class="social-user">@mehrbodjavadi</p>
+                    </div>
+                    <span class="social-arrow"><i class="fas fa-arrow-up-left"></i></span>
+                </a>
+
+                <!-- GitHub -->
+                <a class="social-card reveal" href="https://github.com/mehrbodjavadi86-hash" target="_blank"
+                    rel="noopener noreferrer" style="--social:#f0f6fc;">
+                    <span class="social-glow"></span>
+                    <div class="social-icon"><i class="fab fa-github"></i></div>
+                    <div class="social-info">
+                        <h3>GitHub</h3>
+                        <p class="social-user">mehrbodjavadi86-hash</p>
+                    </div>
+                    <span class="social-arrow"><i class="fas fa-arrow-up-left"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer" id="footer">
+        <div class="footer-ornament" aria-hidden="true"></div>
+        <div class="container footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="logo-mark footer-logo-mark">
+                        <svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true">
+                            <path d="M10 38 L24 8 L38 38" fill="none" stroke="currentColor" stroke-width="3"
+                                stroke-linejoin="round" />
+                            <circle cx="24" cy="40" r="3" fill="currentColor" />
+                            <path d="M16 30 H32" stroke="currentColor" stroke-width="2.2" />
+                        </svg>
+                    </span>
+                    <span class="footer-brand-name" data-i18n="brand">Mehrbodjavadi</span>
+                </div>
+
+                <nav class="footer-nav" aria-label="Footer">
+                    <a href="#home" data-i18n="navHome">خانه</a>
+                    <a href="#about" data-i18n="navAbout">درباره من</a>
+                    <a href="#skills" data-i18n="navSkills">مهارت‌ها</a>
+                    <a href="#contact" data-i18n="navContact">ارتباط با من</a>
+                </nav>
+
+                <div class="footer-social">
+                    <a href="https://t.me/mehrbodir" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i
+                            class="fab fa-telegram-plane"></i></a>
+                    <a href="https://instagram.com/mehrbodjavadi" target="_blank" rel="noopener noreferrer"
+                        aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://github.com/mehrbodjavadi86-hash" target="_blank" rel="noopener noreferrer"
+                        aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-dev" data-i18n="footerDev">توسعه یافته توسط مهربد جوادی</p>
+                <p class="footer-copy" data-i18n="footerCopy">© 2026 Mehrbodjavadi – All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main Script -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
